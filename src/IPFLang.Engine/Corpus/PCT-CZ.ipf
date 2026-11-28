@@ -13,7 +13,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-07-01 DESCRIPTION 'Entry of national phase entry in Czechia'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase entry in Czechia'
 
 # Inputs and groups shared across this regional system are declared once in the base
 # and inherited here. Redeclaring one below overrides the base for this jurisdiction only.
@@ -95,7 +95,7 @@ ENDDEFINE
 
 # File name: PCT-CZ-OFF
 # File content: Official fees for PCT national phase: Czechia
-# Checked against the fees in force on 20 October 2026 (eGuide CZ; UPV fee overview 08/2025)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 

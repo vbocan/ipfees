@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2025-08-07 DESCRIPTION 'Entry of national phase in Brazil'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Brazil'
 
 
 # Groups
@@ -150,22 +150,22 @@ ENDDEFINE
 
 # File name: PCT-BR-OFF
 # File content: Official fees for PCT national phase: Brazil
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide BR; INPI Tabela de Retribuicoes, Portaria INPI/PR 10/2025)
+# Valid until n/a
 
 COMPUTE FEE OFF_BasicNationalFee
-YIELD 260<BRL>
+YIELD 175<BRL>
 ENDCOMPUTE
 
 # The request for examination (INPI code 203) and its claim surcharges are due within 36 months
 # of the international filing date, not on entry (INPI, "Pedido de exame"), so both are optional.
 COMPUTE FEE OFF_ExaminationFee OPTIONAL
-YIELD 870  # 10 claims included; due date 36 months after IFD
+YIELD 590  # 10 claims included; due date 36 months after IFD
 ENDCOMPUTE
 
 COMPUTE FEE OFF_ClaimFee OPTIONAL
-LET CF1 AS 140
-LET CF2 AS 290
-LET CF3 AS 740
+LET CF1 AS 100
+LET CF2 AS 200
+LET CF3 AS 500
 
 # between 10 and incl. 15 claims:
 YIELD CF1*(ClaimCount-10) IF ClaimCount GT 10 AND ClaimCount LTE 15
@@ -184,7 +184,7 @@ COMPUTE FEE OFF_Renewal
 LET RenMonth AS ROUND ( ApplicationDate!MONTHSTONOW ) #calculate difference in months to today
 # No annuity is due for the first two years; the first falls due 24 months after the
 # international filing date.
-YIELD 400<BRL> IF RenMonth GTE 24 # first application annuity (code 220)
+YIELD 780<BRL> IF RenMonth GTE 24 # year 3
 YIELD 0 IF RenMonth LT 24
 ENDCOMPUTE
 

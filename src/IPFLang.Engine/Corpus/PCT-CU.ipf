@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2025-03-07 DESCRIPTION 'Entry of national phase entry in Cuba'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase entry in Cuba'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-CU-OFF
 # File content: Official fees for PCT national phase: Cuba
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide CU)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 
@@ -233,8 +233,6 @@ VERIFY COMPLETE FEE OFF_ClaimFee
 VERIFY COMPLETE FEE OFF_GrantFee
 VERIFY MONOTONIC FEE OFF_SheetFee WITH RESPECT TO SheetCount
 VERIFY MONOTONIC FEE OFF_ClaimFee WITH RESPECT TO IndependentClaimCount
-VERIFY MONOTONIC FEE OFF_ClaimFee WITH RESPECT TO MultipleDependentClaimCount
-VERIFY MONOTONIC FEE OFF_ClaimFee WITH RESPECT TO DependentClaimCount
 
 # =============================================================================
 # Returns

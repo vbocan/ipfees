@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2023-06-02 DESCRIPTION 'Entry of national phase in Georgia'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Georgia'
 
 
 # Groups
@@ -150,20 +150,25 @@ ENDDEFINE
 
 # File name: PCT-GE-OFF
 # File content: Official fees for PCT national phase: Georgia
-# Checked against the fees in force on 20 October 2026 (Sakpatenti fee table; Resolution No 182 of 3 July 2010 as amended; WIPO eGuide GE)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: ['claim']
 
 COMPUTE FEE OFF_BasicNationalFee
-LET Fee1 AS 0.8*100 #examination as to form and publication, up to 30 pages; 20% discount on electronic filing
+LET Fee1 AS 0.8*90 #20% discount on electronic filing
+YIELD Fee1
+ENDCOMPUTE
+
+COMPUTE FEE OFF_SearchFee OPTIONAL #payable after invitation 
+LET Fee1 AS 0.8*90 #20% discount on electronic filing
 YIELD Fee1
 ENDCOMPUTE
 
 COMPUTE FEE OFF_ExaminationFee OPTIONAL #payable after invitation
-LET EF1 AS 0.8*300 #substantive examination up to 10 claims
-LET EF2 AS 0.8*30 #per each additional claim over 10
+LET EF1 AS 0.8*180 #one independent claim
+LET EF2 AS 0.8*120 #per each additional independent claim
 YIELD EF1
-YIELD EF2*(ClaimCount-10) IF ClaimCount GT 10
+YIELD EF2*(IndependentClaimCount-1) IF IndependentClaimCount GT 1
 ENDCOMPUTE
 
 # =============================================================================
@@ -196,6 +201,7 @@ ENDCOMPUTE
 # =============================================================================
 
 VERIFY COMPLETE FEE OFF_BasicNationalFee
+VERIFY COMPLETE FEE OFF_SearchFee
 VERIFY COMPLETE FEE OFF_ExaminationFee
 
 # =============================================================================

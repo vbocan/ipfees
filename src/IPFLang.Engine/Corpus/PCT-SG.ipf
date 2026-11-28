@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2025-09-01 DESCRIPTION 'Entry of national phase in Singapore'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Singapore'
 
 
 # Groups
@@ -150,20 +150,20 @@ ENDDEFINE
 
 # File name: PCT-SG-OFF
 # File content: Official fees for PCT national phase: Singapore
-# Checked against the fees in force on 20 October 2026 (WIPO PCT Applicant's Guide SG; IPOS forms and fees)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 
 COMPUTE FEE OFF_BasicNationalFee
-LET Fee1 AS 210
+LET Fee1 AS 200
 YIELD Fee1
 ENDCOMPUTE
 
 COMPUTE FEE OFF_ExaminationFee OPTIONAL
-LET Fee1 AS 1420
-LET CFee AS 80
+LET Fee1 AS 1350
+LET CFee AS 40
 YIELD Fee1
-YIELD CFee*(ClaimCount-15) IF ClaimCount GT 15
+YIELD CFee*(ClaimCount-20) IF ClaimCount GT 20
 ENDCOMPUTE
 
 #annuities after grant

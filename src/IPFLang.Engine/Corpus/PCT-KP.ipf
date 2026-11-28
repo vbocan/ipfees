@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2025-03-13 DESCRIPTION 'Entry of national phase in Democratic People’s Republic of Korea'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Democratic People’s Republic of Korea'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-KP-OFF
 # File content: Official fees for PCT national phase: Democratic People’s Republic of Korea
-# Checked against the fees in force on 20 October 2026 (eGuide KP)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 

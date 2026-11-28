@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2025-03-07 DESCRIPTION 'entry of national phase in Brunei Darussalam'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'entry of national phase in Brunei Darussalam'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-BN-OFF
 # File content: Official fees for PCT national phase: Brunei Darussalam
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide BN)
+# Valid until n/a
 
 COMPUTE FEE OFF_BasicNationalFee
 YIELD 160<BND>

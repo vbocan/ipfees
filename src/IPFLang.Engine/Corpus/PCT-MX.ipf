@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-01-01 DESCRIPTION 'Entry of national phase in Mexico'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Mexico'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-MX-OFF
 # File content: Official fees for PCT national phase: Mexico
-# Checked against the fees in force on 20 October 2026 (IMPI Tarifa, DOF 15-03-2024; WIPO eGuide MX)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: ['sheet']
 

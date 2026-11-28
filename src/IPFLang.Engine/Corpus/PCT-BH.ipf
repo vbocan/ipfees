@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2023-09-22 DESCRIPTION 'Entry of national phase in Bahrain'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Bahrain'
 
 
 # Groups
@@ -150,22 +150,21 @@ ENDDEFINE
 
 # File name: PCT-BH-OFF
 # File content: Official fees for PCT national phase: Bahrain
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide BH; Ministerial Decision 102/2018 as amended by Order 67/2023)
+# Valid until n/a
 
 COMPUTE FEE OFF_BasicNationalFee
-YIELD 40<BHD> IF EntitySize EQ Entity_Person
+YIELD 270<BHD> IF EntitySize EQ Entity_Person
 YIELD 540<BHD> IF EntitySize NEQ Entity_Person
 ENDCOMPUTE
 
 COMPUTE FEE OFF_PublicationFee
-YIELD 50<BHD> IF EntitySize EQ Entity_Person
+YIELD 160<BHD> IF EntitySize EQ Entity_Person
 YIELD 320<BHD> IF EntitySize NEQ Entity_Person
 ENDCOMPUTE
 
 COMPUTE FEE OFF_Renewal
 LET RenMonth AS ROUND ( ApplicationDate!MONTHSTONOW ) #calculate difference in months to today
-YIELD 100<BHD> IF RenMonth GTE 12 AND EntitySize EQ Entity_Person #year 2
-YIELD 200<BHD> IF RenMonth GTE 12 AND EntitySize NEQ Entity_Person #year 2
+YIELD 200<BHD> IF RenMonth GTE 12 #year 2
 ENDCOMPUTE
 
 # =============================================================================

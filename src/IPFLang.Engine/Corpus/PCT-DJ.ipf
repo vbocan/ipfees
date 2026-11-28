@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-01-01 DESCRIPTION 'Entry of national phase entry in Djibouti'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase entry in Djibouti'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-DJ-OFF
 # File content: Official fees for PCT national phase: Djibouti
-# Checked against the fees in force on 20 October 2026 (eGuide DJ; ODPIC fee table)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 

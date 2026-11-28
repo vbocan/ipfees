@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2025-03-13 DESCRIPTION 'Entry of national phase in Saint Kitts and Nevis'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Saint Kitts and Nevis'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-KN-OFF
 # File content: Official fees for PCT national phase: Saint Kitts and Nevis
-# Checked against the fees in force on 20 October 2026 (eGuide KN)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 # MODULES ApplicationDate

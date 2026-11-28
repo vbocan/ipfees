@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-06-05 DESCRIPTION 'Entry of national phase in Barbados'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Barbados'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-BB-OFF
 # File content: Official fees for PCT national phase: Barbados
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide BB)
+# Valid until n/a
 
 COMPUTE FEE OFF_BasicNationalFee
 YIELD 300<BBD>

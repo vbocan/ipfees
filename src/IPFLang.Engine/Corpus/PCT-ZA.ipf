@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-09-01 DESCRIPTION 'Entry of national phase in South Africa'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in South Africa'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-ZA-OFF
 # File content: Official fees for PCT national phase: South Africa
-# Checked against the fees in force on 20 October 2026 (eGuide ZA)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 

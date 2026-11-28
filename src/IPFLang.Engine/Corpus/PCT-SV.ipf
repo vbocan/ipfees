@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-01-09 DESCRIPTION 'Entry of national phase in El Salvador'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in El Salvador'
 
 
 # Groups
@@ -150,12 +150,12 @@ ENDDEFINE
 
 # File name: PCT-SV-OFF
 # File content: Official fees for PCT national phase: El Salvador
-# Checked against the fees in force on 20 October 2026 (WIPO PCT Applicant's Guide SV)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 
 COMPUTE FEE OFF_BasicNationalFee
-LET Fee1 AS 50
+LET Fee1 AS 57.14
 YIELD Fee1
 ENDCOMPUTE
 

@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-10-15 DESCRIPTION 'Entry of national phase in Syrian Arab Republic'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Syrian Arab Republic'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-SY-OFF
 # File content: Official fees for PCT national phase: Syrian Arab Republic
-# Checked against the fees in force on 20 October 2026 (WIPO PCT Applicant's Guide SY)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: ['page', 'claim', 'claims']
 
@@ -182,17 +182,17 @@ YIELD 0 IF ClaimCount LTE 10
 ENDCOMPUTE
 
 COMPUTE FEE OFF_ExaminationFee
-LET Fee1 AS 20000
-LET Fee2 AS 2000
+LET Fee1 AS 10000
+LET Fee2 AS 1000
 YIELD Fee1 IF EntitySize NEQ Entity_Person
 YIELD Fee2 IF EntitySize EQ Entity_Person
 ENDCOMPUTE
 
 COMPUTE FEE OFF_Renewal
-LET RenFee2 AS 5500
-LET RenFee3 AS 6000
-LET RenFee2P AS 300
-LET RenFee3P AS 350
+LET RenFee2 AS 4500
+LET RenFee3 AS 5000
+LET RenFee2P AS 250
+LET RenFee3P AS 300
 
 LET RenMonth AS ROUND ( ApplicationDate!MONTHSTONOW ) #calculate difference in months to today
 CASE EntitySize NEQ Entity_Person AS

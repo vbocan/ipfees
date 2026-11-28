@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-08-01 DESCRIPTION 'Entry of national phase in Israel'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Israel'
 
 
 # Groups
@@ -150,24 +150,24 @@ ENDDEFINE
 
 # File name: PCT-IL-OFF
 # File content: Official fees for PCT national phase: Israel
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide IL)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 
 COMPUTE FEE OFF_BasicNationalFee
-LET Fee1 AS 2402
+LET Fee1 AS 2183
 YIELD Fee1
 ENDCOMPUTE
 
 COMPUTE FEE OFF_SheetFee
-LET Fee1 AS 300
+LET Fee1 AS 273
 YIELD Fee1*CEIL( ( SheetCount - 100 ) / 50 ) IF SheetCount GT 100
 # Nothing is due in the remaining case; stated so the schedule answers it.
 YIELD 0 IF SheetCount LTE 100
 ENDCOMPUTE
 
 COMPUTE FEE OFF_ClaimFee
-LET Fee1 AS 616
+LET Fee1 AS 560
 YIELD Fee1*(ClaimCount-50) IF ClaimCount GT 50
 # Nothing is due in the remaining case; stated so the schedule answers it.
 YIELD 0 IF ClaimCount LTE 50

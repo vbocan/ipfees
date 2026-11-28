@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2025-12-04 DESCRIPTION 'Entry of national phase in Angola'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Angola'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-AO-OFF
 # File content: Official fees for PCT regional phase: Angola
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide AO)
+# Valid until n/a
 
 COMPUTE FEE OFF_BasicNationalFee
 YIELD 27722<AOA>

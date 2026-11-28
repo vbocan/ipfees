@@ -4,7 +4,7 @@
 # Entry of national phase in Bulgaria
 #
 # Category: OfficialFees
-# Currency: EUR
+# Currency: BGN
 # Phase: National Phase
 #
 # Inherits from: bases/base_ep.ipf
@@ -13,7 +13,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-01-01 DESCRIPTION 'Entry of national phase in Bulgaria'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Bulgaria'
 
 # Inputs and groups shared across this regional system are declared once in the base
 # and inherited here. Redeclaring one below overrides the base for this jurisdiction only.
@@ -95,19 +95,18 @@ ENDDEFINE
 
 # File name: PCT-BG-OFF
 # File content: Official fees for PCT national phase: Bulgaria
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide BG; Tariff of Fees, Decree No. 13 of 27 February 2025)
-# Bulgaria charges in euro from 1 January 2026.
+# Valid until n/a
 
 COMPUTE FEE OFF_BasicNationalFee
-YIELD 20.45+35.79 #filing plus publication fees
+YIELD 40+70 #filing plus publication fees
 ENDCOMPUTE
 
 COMPUTE FEE OFF_ExaminationFee
-YIELD 92.03<EUR>
+YIELD 180<BGN>
 ENDCOMPUTE
 
 COMPUTE FEE OFF_PriorityFee
-YIELD 10.23*PriorityCount
+YIELD 20*PriorityCount
 ENDCOMPUTE
 
 # =============================================================================
@@ -147,6 +146,6 @@ VERIFY COMPLETE FEE OFF_PriorityFee
 # Returns
 # =============================================================================
 
-RETURN Currency AS 'EUR'
+RETURN Currency AS 'BGN'
 RETURN Jurisdiction AS 'BG'
 RETURN JurisdictionName AS 'Entry of national phase in Bulgaria'

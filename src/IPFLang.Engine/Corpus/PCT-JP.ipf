@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2022-04-01 DESCRIPTION 'Entry of national phase in Japan'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Japan'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-JP-OFF
 # File content: Official fees for PCT national phase: Japan
-# Checked against the fees in force on 20 October 2026 (eGuide JP, JPO fee schedule)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 
@@ -168,7 +168,7 @@ LET ExFee2 AS 83000 #ISA=JP
 LET CF2 AS 2400
 LET ExFee3 AS 124000 #ISA <> JP
 LET CF3 AS 3600
-LET ExFee4 AS 110000 #ISA be search organization designated by JPO; no clue  what cases these are -> omitting 
+LET ExFee4 AS 111000 #ISA be search organization designated by JPO; no clue  what cases these are -> omitting 
 LET CF4 AS 3200
 
 YIELD ExFee1 + CF1*ClaimCount IF ISR_AVAILABLE EQ FALSE

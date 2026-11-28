@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-02-13 DESCRIPTION 'Entry of national phase in Colombia'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Colombia'
 
 
 # Groups
@@ -150,16 +150,16 @@ ENDDEFINE
 
 # File name: PCT-CO-OFF
 # File content: Official fees for PCT national phase: Colombia
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide CO; SIC Resolucion 6167 de 2026, online rates)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 
 COMPUTE FEE OFF_BasicNationalFee
-YIELD 118000<COP>
+YIELD 84840<COP>
 ENDCOMPUTE
 
 COMPUTE FEE OFF_ExaminationFee OPTIONAL
-YIELD 1599500<COP>
+YIELD 1151240<COP>
 ENDCOMPUTE
 
 #annuities only payable after grant

@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2023-03-31 DESCRIPTION 'Entry of national phase entry in Dominican Republic'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase entry in Dominican Republic'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-DO-OFF
 # File content: Official fees for PCT national phase: Dominican Republic
-# Checked against the fees in force on 20 October 2026 (eGuide DO; ONAPI tasas 31 March 2023)
+# Valid until n/a
 # Is newer than 30 days: True
 # Fees keywords: ['sheet']
 

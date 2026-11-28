@@ -4,7 +4,7 @@
 # Entry of national phase in Nicaragua
 #
 # Category: OfficialFees
-# Currency: USD
+# Currency: NIO
 # Phase: National Phase
 #
 # Usage:
@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2020-04-03 DESCRIPTION 'Entry of national phase in Nicaragua'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Nicaragua'
 
 
 # Groups
@@ -150,13 +150,12 @@ ENDDEFINE
 
 # File name: PCT-NI-OFF
 # File content: Official fees for PCT national phase: Nicaragua
-# Checked against the fees in force on 20 October 2026 (Ley No. 1025, La Gaceta 3 April 2020)
-# Fees are set in Central American pesos (CA$, at par with the US dollar) and paid in cordobas.
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 
 COMPUTE FEE OFF_BasicNationalFee
-LET Fee1 AS 240 #first 20 claims
+LET Fee1 AS 200
 YIELD Fee1
 ENDCOMPUTE
 
@@ -197,6 +196,6 @@ VERIFY COMPLETE FEE OFF_BasicNationalFee
 # Returns
 # =============================================================================
 
-RETURN Currency AS 'USD'
+RETURN Currency AS 'NIO'
 RETURN Jurisdiction AS 'NI'
 RETURN JurisdictionName AS 'Entry of national phase in Nicaragua'

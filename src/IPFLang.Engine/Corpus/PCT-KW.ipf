@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2025-03-13 DESCRIPTION 'Entry of national phase in Kuwait'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Kuwait'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-KW-OFF
 # File content: Official fees for PCT national phase: Kuwait
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide KW)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 

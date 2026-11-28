@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2022-03-01 DESCRIPTION 'Entry of national phase in Belize'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Belize'
 
 
 # Groups
@@ -150,21 +150,21 @@ ENDDEFINE
 
 # File name: PCT-BZ-OFF
 # File content: Official fees for PCT national phase: Belize
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide BZ; Patents (Amendment) Regulations 2022, SI 26 of 2022)
+# Valid until n/a
 
 COMPUTE FEE OFF_BasicNationalFee
-LET Fee AS 450
+LET Fee AS 300
 YIELD Fee
 ENDCOMPUTE
 
 COMPUTE FEE OFF_GrantFee OPTIONAL
-LET Fee AS 550
+LET Fee AS 300
 YIELD Fee
 ENDCOMPUTE
 
 COMPUTE FEE OFF_Renewal
 LET RenMonth AS ROUND ( ApplicationDate!MONTHSTONOW ) #calculate difference in months to today
-# The first annuity is included in the 450 BZD filing fee.
+YIELD 100<BZD>
 YIELD 200<BZD> IF RenMonth GTE 12 #year 2
 YIELD 300<BZD> IF RenMonth GTE 24 #year 3
 ENDCOMPUTE

@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-01-01 DESCRIPTION 'Entry of national phase in Iran'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Iran'
 
 
 # Groups
@@ -150,13 +150,13 @@ ENDDEFINE
 
 # File name: PCT-IR-OFF
 # File content: Official fees for PCT national phase: Iran (Islamic Republic of)
-# Checked against the fees in force on 20 October 2026 (eGuide IR)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 
 COMPUTE FEE OFF_BasicNationalFee
-LET Fee1 AS 2500000
-LET Fee2 AS 500000
+LET Fee1 AS 100000
+LET Fee2 AS 10000
 
 YIELD Fee1 IF EntitySize NEQ Entity_Person
 YIELD Fee2 IF EntitySize EQ Entity_Person

@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2024-10-01 DESCRIPTION 'Entry of national phase in Australia'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Australia'
 
 
 # Groups
@@ -150,15 +150,15 @@ ENDDEFINE
 
 # File name: PCT-AU-OFF
 # File content: Official fees for PCT national phase: Australia
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide AU; IP Australia fee page and summary of 1 October 2024 fee changes)
+# Valid until n/a
 
 COMPUTE FEE OFF_BasicNationalFee
-YIELD 400<AUD>
+YIELD 370<AUD>
 ENDCOMPUTE
 
 COMPUTE FEE OFF_ExaminationFee OPTIONAL #Ex Request within 5 years of IFD
-YIELD 350<AUD> IF IPRP EQ IPRP_AU
-YIELD 550<AUD> IF IPRP NEQ IPRP_AU
+YIELD 300<AUD> IF IPRP EQ IPRP_AU
+YIELD 490<AUD> IF IPRP NEQ IPRP_AU
 ENDCOMPUTE
 
 

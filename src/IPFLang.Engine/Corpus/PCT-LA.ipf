@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2025-04-01 DESCRIPTION 'Entry of national phase in Lao People’s Democratic Republic '
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Lao People’s Democratic Republic '
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-LA-OFF
 # File content: Official fees for PCT national phase: Lao People’s Democratic Republic
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide LA)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 

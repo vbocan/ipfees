@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-06-04 DESCRIPTION 'Entry of national phase in Sri Lanka'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Sri Lanka'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-LK-OFF
 # File content: Official fees for PCT national phase: Sri Lanka
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide LK)
+# Valid until n/a
 # Is newer than 30 days: True
 # Fees keywords: []
 

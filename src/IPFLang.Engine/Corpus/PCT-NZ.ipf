@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2020-02-13 DESCRIPTION 'Entry of national phase in New Zealand'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in New Zealand'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-NZ-OFF
 # File content: Official fees for PCT national phase: New Zealand
-# Checked against the fees in force on 20 October 2026 (IPONZ patent fees; WIPO eGuide NZ)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 

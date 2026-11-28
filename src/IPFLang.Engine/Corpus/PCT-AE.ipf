@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-05-07 DESCRIPTION 'Entry of national phase in UAE'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in UAE'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-AE-OFF
 # File content: Official fees for PCT regional phase: UAE
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide AE; Ministry of Economy and Tourism service pages)
+# Valid until n/a
 
 COMPUTE FEE OFF_BasicNationalFee
 YIELD 2000<AED> IF EntitySize NEQ Entity_Person

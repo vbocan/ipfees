@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-06-11 DESCRIPTION 'Entry of national phase in Honduras'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Honduras'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-HN-OFF
 # File content: Official fees for PCT national phase: Honduras
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide HN)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 

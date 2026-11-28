@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-01-01 DESCRIPTION 'Entry of national phase entry in Costa Rica'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase entry in Costa Rica'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-CR-OFF
 # File content: Official fees for PCT national phase: Costa Rica
-# Checked against the fees in force on 20 October 2026 (WIPO eGuide CR)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 

@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-09-01 DESCRIPTION 'Entry of national phase in Egypt'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Egypt'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-EG-OFF
 # File content: Official fees for PCT national phase: Egypt
-# Checked against the fees in force on 20 October 2026 (eGuide EG)
+# Valid until n/a
 # Is newer than 30 days: False
 # Fees keywords: []
 
@@ -160,7 +160,7 @@ YIELD Fee1
 ENDCOMPUTE
 
 COMPUTE FEE OFF_ExaminationFee OPTIONAL
-LET Fee1 AS 50000
+LET Fee1 AS 17000
 YIELD Fee1
 ENDCOMPUTE
 

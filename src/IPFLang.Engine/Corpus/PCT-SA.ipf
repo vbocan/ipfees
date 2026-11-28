@@ -12,7 +12,7 @@
 #
 # =============================================================================
 
-VERSION '2026.10' EFFECTIVE 2026-02-01 DESCRIPTION 'Entry of national phase in Saudi Arabia'
+VERSION '2024.1' EFFECTIVE 2024-01-01 DESCRIPTION 'Entry of national phase in Saudi Arabia'
 
 
 # Groups
@@ -150,7 +150,7 @@ ENDDEFINE
 
 # File name: PCT-SA-OFF
 # File content: Official fees for PCT national phase: Saudi Arabia
-# Checked against the fees in force on 20 October 2026 (eGuide SA)
+# Valid until n/a
 # Is newer than 30 days: True
 # Fees keywords: []
 
