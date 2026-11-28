@@ -96,3 +96,15 @@ The corrections below fix how a fee is charged and keep the amounts of the corpu
   the sheets fall in (11 to 20, 21 to 30, 31 to 40) and above 40 sheets a further fee for each
   set of 10 sheets. The schedule multiplied each band's fee by the number of sheets in it, so 35
   sheets cost 7,200,000 XAF instead of 600,000, and it did not round the sets of 10 up.
+
+### Changes the platform's checks require
+
+The corpus keeps the fees of the January 2024 baseline. Two changes that do not alter any amount
+are carried on top, because the current platform refuses or splits schedules without them:
+
+- **Monotonicity directives.** Eight directives in BY, CU, KG, TM, US and UZ named `ClaimCount` for
+  fees that read another count, and could never fail. Each names the count its fee reads, and
+  `ScheduleVerifier` refuses a directive on an input the fee does not read.
+- **Labels.** The national schedules label the application date and the number of pages as the
+  regional bases do ("Application date (international filing date)", "Number of pages/sheets"),
+  so that a quotation across both kinds of schedule asks one question for each.
